@@ -1,0 +1,18 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "sara",
+      "email": "sara@gmail",
+      "edad": 20,
+      "ciudad": "popayan"
+    },
+    {
+      "id": 2,
+      "nombre": "yo ",
+      "email": "kev@gmail.com",
+      "edad": 19,
+      "ciudad": "popayan"
+    }
+  ]
+}
